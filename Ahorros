@@ -68,7 +68,7 @@ cargo_fijo         = 289.74;  % MXN/mes
 cargo_distribucion = 230.35;  % MXN/kW-mes
 cargo_capacidad    = 405.09;  % MXN/kW-mes
 
-FP_min = 0.97;
+FP_min = 0.95;
 
 % Carpeta de guardado
 guardar_figuras = true;
